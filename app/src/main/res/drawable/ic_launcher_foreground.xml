@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Minimal camera body -->
+    <path
+        android:pathData="M33,38 L75,38 Q80,38 80,43 L80,67 Q80,72 75,72 L33,72 Q28,72 28,67 L28,43 Q28,38 33,38 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineJoin="round" />
+
+    <!-- Center lens ring -->
+    <path
+        android:pathData="M54,45 A10,10 0 1,0 54,65 A10,10 0 1,0 54,45 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5" />
+
+    <!-- Inner lens dot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,52.5 A2.5,2.5 0 1,0 54,57.5 A2.5,2.5 0 1,0 54,52.5 Z" />
+
+    <!-- Viewfinder / flash dot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,43 A2,2 0 1,0 70,47 A2,2 0 1,0 70,43 Z" />
+</vector>
