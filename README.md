@@ -34,7 +34,7 @@ Save, reuse, and delete your own custom mixes locally on your device.
 
 ## Tech Stack
 - **Language:** Kotlin
-- **UI:** Material 3, pure-black Nothing OS-inspired monochrome layout with `#D71921` accents
+- **UI:** Material 3, pure-black Minimal and monochrome layout with `#D71921` accents
 - **Storage:** Local preset persistence via `SharedPreferences` + JSON
 - **Build:** Android Studio & Gradle
 
